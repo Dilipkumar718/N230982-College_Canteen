@@ -1,0 +1,395 @@
+/* ==================================
+   CAMPUS CANTEEN - MODERN WEBSITE
+================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+
+:root {
+    --orange: #f47721;
+    --dark: #202a35;
+    --cream: #fff8f0;
+    --green: #248653;
+    --text: #343b43;
+    --white: #ffffff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+body {
+    font-family: 'Poppins', Arial, sans-serif;
+    background: #f7f8fa;
+    color: var(--text);
+    line-height: 1.7;
+}
+
+/* ===== HEADER ===== */
+
+header {
+    background: var(--dark);
+    color: white;
+    padding: 20px 6%;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+}
+
+header h1 {
+    font-size: 30px;
+    font-weight: 800;
+    letter-spacing: -1px;
+}
+
+header p {
+    color: #d5dce3;
+    font-size: 14px;
+}
+
+/* ===== NAVIGATION ===== */
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 8px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 9px 15px;
+    border-radius: 7px;
+    font-size: 13px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background: var(--orange);
+    color: white;
+}
+
+/* ===== GENERAL SECTIONS ===== */
+
+section {
+    width: 100%;
+    padding: 65px 7%;
+    margin: 0 auto;
+}
+
+section:nth-of-type(even) {
+    background: white;
+}
+
+section h2 {
+    font-size: 29px;
+    font-weight: 700;
+    margin-bottom: 25px;
+    color: var(--dark);
+}
+
+section h3 {
+    margin: 20px 0 12px;
+    color: var(--dark);
+}
+
+section p {
+    margin-bottom: 14px;
+}
+
+/* ===== HOME / HERO ===== */
+
+.hero {
+    min-height: 430px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 75px 8%;
+    color: white;
+    background:
+        linear-gradient(90deg,
+            rgba(25, 30, 35, 0.94),
+            rgba(25, 30, 35, 0.45)),
+        linear-gradient(135deg, #b84e16, #f49a43);
+    border-radius: 0 0 35px 35px;
+}
+
+.hero h2 {
+    color: white;
+    font-size: clamp(32px, 5vw, 52px);
+    max-width: 650px;
+    line-height: 1.2;
+}
+
+.hero p {
+    font-size: 17px;
+    color: #f5f5f5;
+    margin: 15px 0 25px;
+}
+
+.hero a {
+    display: inline-block;
+    background: var(--orange);
+    color: white;
+    text-decoration: none;
+    padding: 13px 27px;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.hero a:hover {
+    background: #dc5c0c;
+    transform: translateY(-2px);
+}
+
+/* ===== DEMONSTRATION CARDS ===== */
+
+.demo-container,
+.demo-grid,
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 22px;
+}
+
+.card,
+.demo-card,
+.feature-card {
+    background: white;
+    padding: 25px;
+    border-radius: 14px;
+    border: 1px solid #edf0f3;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.05);
+    transition: 0.3s;
+}
+
+.card:hover,
+.demo-card:hover,
+.feature-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.09);
+}
+
+/* ===== BUTTONS ===== */
+
+button,
+.btn {
+    border: none;
+    background: var(--orange);
+    color: white;
+    padding: 11px 19px;
+    border-radius: 7px;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+    margin: 5px 4px 5px 0;
+}
+
+button:hover,
+.btn:hover {
+    background: #d95d12;
+    transform: translateY(-2px);
+}
+
+/* ===== INPUTS ===== */
+
+input,
+select,
+textarea {
+    width: 100%;
+    max-width: 450px;
+    padding: 12px 14px;
+    border: 1px solid #d9dee5;
+    border-radius: 7px;
+    font-family: inherit;
+    font-size: 14px;
+    margin: 7px 0 14px;
+    outline: none;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: var(--orange);
+    box-shadow: 0 0 0 3px rgba(244, 119, 33, 0.12);
+}
+
+/* ===== FOOD MENU ===== */
+
+#foodMenu,
+.food-menu,
+.menu-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+    width: 100%;
+}
+
+.food-card,
+.menu-item,
+.food-item {
+    background: white;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.07);
+    border: 1px solid #edf0f3;
+    transition: 0.3s;
+}
+
+.food-card:hover,
+.menu-item:hover,
+.food-item:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.12);
+}
+
+/* Food photos, if your HTML contains img elements */
+.food-card img,
+.menu-item img,
+.food-item img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    display: block;
+}
+
+/* Food card content */
+.food-card h3,
+.menu-item h3,
+.food-item h3 {
+    padding: 12px 15px 0;
+}
+
+.food-card p,
+.menu-item p,
+.food-item p {
+    padding: 5px 15px;
+}
+
+.food-card button,
+.menu-item button,
+.food-item button {
+    margin: 12px 15px 18px;
+}
+
+/* ===== TABLE / SHOPPING CART ===== */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    margin: 20px 0;
+}
+
+th {
+    background: var(--dark);
+    color: white;
+    padding: 15px;
+    text-align: left;
+}
+
+td {
+    padding: 13px 15px;
+    border-bottom: 1px solid #edf0f3;
+}
+
+tr:hover td {
+    background: #fff8f0;
+}
+
+#cart,
+.cart-container {
+    width: 100%;
+    margin: 25px auto;
+    overflow-x: auto;
+}
+
+/* ===== POPUP / EVENT AREAS ===== */
+
+pre,
+.output,
+.result {
+    background: #202a35;
+    color: #d8f5df;
+    padding: 17px;
+    border-radius: 9px;
+    overflow-x: auto;
+    margin: 12px 0;
+}
+
+/* ===== FOOTER ===== */
+
+footer {
+    background: var(--dark);
+    color: white;
+    padding: 30px 7%;
+    text-align: center;
+    margin-top: 40px;
+}
+
+footer p {
+    color: #d5dce3;
+}
+
+/* ===== RESPONSIVE DESIGN ===== */
+
+@media (max-width: 768px) {
+    header {
+        padding: 18px 5%;
+    }
+
+    header h1 {
+        font-size: 24px;
+    }
+
+    nav {
+        gap: 5px;
+    }
+
+    nav a {
+        padding: 8px 10px;
+        font-size: 12px;
+    }
+
+    section {
+        padding: 42px 5%;
+    }
+
+    section h2 {
+        font-size: 23px;
+    }
+
+    .hero {
+        min-height: 350px;
+        padding: 50px 7%;
+    }
+
+    #foodMenu,
+    .food-menu,
+    .menu-container,
+    .demo-container,
+    .demo-grid,
+    .features-grid {
+        grid-template-columns: 1fr;
+    }
+
+    table {
+        min-width: 550px;
+    }
+}
