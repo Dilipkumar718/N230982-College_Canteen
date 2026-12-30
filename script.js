@@ -1,12 +1,3 @@
-/* =====================================
-   OKKASARI THINTE CANTEEN
-   MAIN JAVASCRIPT
-===================================== */
-
-
-/* =====================================
-   1. WELCOME POPUP
-===================================== */
 
 const welcomePopup = document.getElementById("welcomePopup");
 
